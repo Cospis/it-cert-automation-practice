@@ -25,6 +25,8 @@ import socket
 import socketserver
 import sys
 
+import utils.transport
+import utils.session
 # TCP port for listening to connections, if no port is received
 DEFAULT_PORT=8000
 
